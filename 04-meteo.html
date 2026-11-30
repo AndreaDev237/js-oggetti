@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traccia 04 · Il meteo a scelta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main>
+  <p class="consegna">Traccia 04 · Il meteo a scelta. La consegna è nel README. Scrivi solo in <code>js/04-meteo.js</code>, poi salva e premi F5.</p>
+  <h1>Il meteo di Milano</h1>
+  <p>
+    <label for="campo-dato">Che cosa vuoi sapere?</label><br>
+    <select id="campo-dato">
+      <option value="temperatura">Temperatura</option>
+      <option value="vento">Vento</option>
+      <option value="umidita">Umidità</option>
+      <option value="cielo">Cielo</option>
+      <option value="pressione">Pressione</option>
+    </select>
+    <button type="button" id="pulsante-mostra">Mostra</button>
+  </p>
+  <p id="risposta-meteo" class="risposta"></p>
+  </main>
+
+  <script src="js/04-meteo.js"></script>
+</body>
+
+</html>
